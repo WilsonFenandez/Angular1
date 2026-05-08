@@ -1,0 +1,37 @@
+<div class="card p-4">
+
+  <h1 class="text-primary">
+    {{ titulo }}
+  </h1>
+
+  <form
+    (submit)="agregar(txt.value)">
+
+    <input
+      #txt
+      type="text"
+      class="form-control mb-3"
+      placeholder="Nuevo item">
+
+    <button
+      class="btn btn-success">
+
+      Agregar
+
+    </button>
+
+  </form>
+
+  <ul class="list-group">
+
+    <li
+      *ngFor="let item of items"
+      class="list-group-item">
+
+      {{ item }}
+
+    </li>
+
+  </ul>
+
+</div>
